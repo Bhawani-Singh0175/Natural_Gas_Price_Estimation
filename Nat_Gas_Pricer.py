@@ -133,10 +133,14 @@ MONTH_NAMES = [
 ]
 
 _SEARCH_PATHS = [
-    Path(__file__).parent / "Nat_Gas.csv",
-    Path("/mnt/user-data/uploads/Nat_Gas.csv"),
+    Path(__file__).parent / "Nat_Gas_Data.csv",
+    Path("/mnt/user-data/uploads/Nat_Gas_Data.csv"),
 ]
-DATA_PATH: Path = next((p for p in _SEARCH_PATHS if p.exists()), Path("Nat_Gas.csv"))
+
+DATA_PATH: Path = next(
+    (p for p in _SEARCH_PATHS if p.exists()),
+    Path("Nat_Gas_Data.csv")
+)
 
 
 # ─────────────────────────────────────────────────────────────────────────────
